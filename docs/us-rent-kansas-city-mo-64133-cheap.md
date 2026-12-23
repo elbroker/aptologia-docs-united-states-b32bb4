@@ -1,0 +1,12 @@
+# 21 Cheap Apartments for Rent in ZIP 64133 (Kansas City area) Under $950
+
+> Cheap Apartments for Rent in ZIP 64133 (Kansas City area): 21 listings, from $600. Median $850/mo. Prices in USD per month. Figures from active listings,…
+
+## Key figures
+
+1. How many cheap apartments for rent in ZIP 64133 (Kansas City area) are there? 21 active listings as of December 18, 2026, without duplicates.
+2. What is the median rent of cheap apartments for rent in ZIP 64133 (Kansas City area)? There are 21 cheap apartments for rent in ZIP 64133 (Kansas City area) today. The median rent is $850 per month; 8 in 10 are between $740 and $925.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/kansas-city-mo/64133/cheap](https://www.aptologia.com/us/rent/kansas-city-mo/64133/cheap)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
