@@ -1,0 +1,12 @@
+# Apartments for Rent in Ramblin Creek Estates/South Salmon Creek…
+
+> Apartments for Rent in Ramblin Creek Estates/South Salmon Creek Avenue, Vancouver, WA Under $2,000: 16 listings, from $1,469. Median $1,718/mo. Prices in…
+
+## At a glance
+
+1. What is the median rent of apartments for rent in Ramblin Creek Estates/South Salmon Creek Avenue, Vancouver, WA under $2,000? There are 16 apartments for rent in Ramblin Creek Estates/South Salmon Creek Avenue, Vancouver, WA under $2,000 today. The median rent is $1,718 per month; 8 in 10 are between $1,469 and $1,932.
+2. How many apartments for rent in Ramblin Creek Estates/South Salmon Creek Avenue, Vancouver, WA under $2,000 are there? 16 active listings as of December 18, 2026, without duplicates.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/vancouver-wa/ramblin-creek-estates-south-salmon-creek-avenue/under-2000](https://www.aptologia.com/us/rent/vancouver-wa/ramblin-creek-estates-south-salmon-creek-avenue/under-2000)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
